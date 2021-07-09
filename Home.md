@@ -11,6 +11,7 @@ Passive Summons
 | Knockback Resistance | 0.00 |
 | Movement Speed       | 1.00 |
 | Follow Range         | 64.0 |
+
 |   **Summoned Bat**   |      |
 |----------------------|------|
 | Max Health           | 6.00 |
