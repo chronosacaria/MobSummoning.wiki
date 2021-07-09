@@ -2,8 +2,8 @@ Welcome to the Mob Summoning wiki!
 
 Passive Summons
 ***
-|     Summoned Bat     |      |
-|:--------------------:|------|
+|   **Summoned Bat**   |      |
+|----------------------|------|
 | Max Health           | 6.00 |
 | Attack Damage        | 1.00 |
 | Attack Knockback     | 0.00 |
